@@ -1,0 +1,32 @@
+<!DOCTYPE html> <!-- 宣告文件類型為 HTML5 -->
+<html lang="zh-Hant"> <!-- 設定網頁主要語言為繁體中文 -->
+  <head> <!-- 網頁標頭區塊 -->
+    <meta charset="utf-8" /> <!-- 設定字元編碼為 UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- 自適應視窗寬度 -->
+    <title>p5.js + Three.js 漂浮平台 3D 場景</title> <!-- 網頁標題 -->
+
+    <!-- 載入 p5.js 核心函式庫 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+    <!-- 載入 Three.js 3D 渲染函式庫 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <style> /* 消除網頁預設邊距並滿版顯示畫布 */
+      html, body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background-color: #d6ecfa;
+      }
+      canvas {
+        display: block;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- 先載入 scene.js 定義 FloatingSceneManager 類別 -->
+    <script src="scene.js"></script>
+    <!-- 再載入 sketch.js 執行 setup() 與 draw() -->
+    <script src="sketch.js"></script>
+  </body>
+</html>
